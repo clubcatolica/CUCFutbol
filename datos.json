@@ -1,5 +1,5 @@
 {
- "actualizado": "17/11/2026",
+ "actualizado": "03/12/2026",
  "equipos": {
   "cuc": {
    "nombre": "Universidad Católica",
@@ -1494,7 +1494,7 @@
      "hora": "11:15",
      "rival": "clubfuerzaaere",
      "condicion": "V",
-     "cancha": "()",
+     "cancha": "Fuerza Aérea",
      "gf": 5,
      "gc": 0
     },
